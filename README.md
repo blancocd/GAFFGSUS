@@ -16,7 +16,7 @@
     <sup>4</sup>ETH Zurich
   </p>
   <h3 align="center">
-    <a href="https://arxiv.org/abs/XXXX.XXXXX">Paper</a> | <a href="https://blancocd.com/ThesisWeb/">Project Page</a> | <a href="MODEL_ZOO.md">Model Zoo</a>
+    <a href="https://arxiv.org/abs/2611.35287">Paper</a> | <a href="https://blancocd.com/ThesisWeb/">Project Page</a> | <a href="MODEL_ZOO.md">Model Zoo</a>
   </h3>
 </p>
 
@@ -127,7 +127,7 @@ If you find this work useful, please consider citing:
 @article{diazblanco2026geometrically,
   title   = {Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes},
   author  = {D{\'i}az Blanco, C{\'e}sar and Yu, Zehao and Xu, Haofei and Geiger, Andreas},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2611.35287},
   year    = {2026}
 }
 ```
